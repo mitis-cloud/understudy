@@ -1,22 +1,23 @@
-<div align="center">
-  <img src="docs/assets/understudy-badge.png" alt="" width="190">
-  <br>
+<a href="https://mitis.dev/en/open-source/#understudy">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/wordmark-dark.png">
-    <img src="docs/assets/wordmark-light.png" alt="Understudy" width="330">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.png">
+    <img src="docs/assets/banner-light.png" width="100%" alt="mitis — Understudy. One replica.">
   </picture>
+</a>
+
+<div align="center">
   <p><b>Best-effort high availability with one replica.</b><br>
   Run singleton workloads through node drains, upgrades, consolidation and spot<br>
   reclaims, without paying for a second replica around the clock.</p>
-  <p><sub>Maintained by <a href="https://mitis.dev">mitis</a> - Kubernetes &amp; FinOps</sub></p>
+  <p><a href="#install">Install</a> · <a href="#results">Test results</a> · <a href="#how-it-works">How it works</a> · <a href="https://mitis.dev/en/open-source/#understudy">More from mitis</a></p>
   <p>
-    <a href="https://github.com/kylan11/understudy/releases"><img alt="Release" src="https://img.shields.io/github/v/release/kylan11/understudy?style=for-the-badge&label=release&color=1f6feb"></a>
-    <a href="https://artifacthub.io/packages/search?repo=understudy"><img alt="Artifact Hub" src="https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/understudy&style=for-the-badge"></a>
-    <a href="https://github.com/kylan11/understudy/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/kylan11/understudy?style=for-the-badge&color=2ea043"></a>
-    <a href="https://github.com/kylan11/understudy/actions/workflows/ci.yaml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/kylan11/understudy/ci.yaml?branch=main&style=for-the-badge&label=build"></a>
-    <a href="go.mod"><img alt="Go version" src="https://img.shields.io/github/go-mod/go-version/kylan11/understudy?style=for-the-badge"></a>
-    <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/kylan11/understudy?style=for-the-badge"></a>
-    <a href="https://github.com/kylan11/understudy/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/kylan11/understudy?style=for-the-badge&color=e3b341"></a>
+    <a href="https://github.com/mitis-cloud/understudy/releases"><img alt="Release" src="https://img.shields.io/github/v/release/mitis-cloud/understudy?style=flat-square&labelColor=101725&label=release&color=2854f5"></a>
+    <a href="https://artifacthub.io/packages/search?repo=understudy"><img alt="Artifact Hub" src="https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/understudy&style=flat-square&labelColor=101725"></a>
+    <a href="https://github.com/mitis-cloud/understudy/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/mitis-cloud/understudy?style=flat-square&labelColor=101725&color=2854f5"></a>
+    <a href="https://github.com/mitis-cloud/understudy/actions/workflows/ci.yaml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/mitis-cloud/understudy/ci.yaml?branch=main&style=flat-square&labelColor=101725&label=build"></a>
+    <a href="go.mod"><img alt="Go version" src="https://img.shields.io/github/go-mod/go-version/mitis-cloud/understudy?style=flat-square&labelColor=101725&color=2854f5"></a>
+    <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/mitis-cloud/understudy?style=flat-square&labelColor=101725&color=2854f5"></a>
+    <a href="https://github.com/mitis-cloud/understudy/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/mitis-cloud/understudy?style=flat-square&labelColor=101725&color=2854f5"></a>
   </p>
   <img src="docs/assets/terminal-demo.svg" width="720" alt="Terminal simulation: the pod in production receives a spot interruption notice, Understudy holds the eviction and starts a stand-in pod that goes from Pending to Running; only then does the original terminate. The probe records 764 requests, 1 failed.">
 </div>

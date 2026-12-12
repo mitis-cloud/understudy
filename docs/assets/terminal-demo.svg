@@ -4,13 +4,13 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
       font-size: 13px;
     }
-    .t { fill: rgba(242, 241, 236, 0.88); }
-    .dim { fill: rgba(242, 241, 236, 0.55); }
-    .ok { fill: #53c287; }
-    .warn { fill: #d29284; }
-    .bar-title { font-size: 11.5px; letter-spacing: 0.6px; fill: rgba(242, 241, 236, 0.55); }
-    .probe-label { fill: rgba(242, 241, 236, 0.7); }
-    .probe-strong { fill: #f2f1ec; font-weight: 700; }
+    .t { fill: rgba(244, 246, 255, 0.88); }
+    .dim { fill: rgba(244, 246, 255, 0.55); }
+    .ok { fill: #97b5ff; }
+    .warn { fill: #ff9a80; }
+    .bar-title { font-size: 11.5px; letter-spacing: 0.6px; fill: rgba(244, 246, 255, 0.55); }
+    .probe-label { fill: rgba(244, 246, 255, 0.7); }
+    .probe-strong { fill: #f4f6ff; font-weight: 700; }
 
     .stage { animation: stage 16s linear infinite both; }
     .cover { animation: cover 16s linear infinite both; }
@@ -103,17 +103,17 @@
     }
   </style>
 
-  <rect x="0.5" y="0.5" width="719" height="227" rx="10" fill="#090d0b" stroke="rgba(242, 241, 236, 0.14)"/>
-  <line x1="1" y1="36" x2="719" y2="36" stroke="rgba(242, 241, 236, 0.1)"/>
-  <rect x="16" y="15" width="8" height="8" fill="#53c287"/>
+  <rect x="0.5" y="0.5" width="719" height="227" rx="10" fill="#101725" stroke="rgba(244, 246, 255, 0.14)"/>
+  <line x1="1" y1="36" x2="719" y2="36" stroke="rgba(244, 246, 255, 0.1)"/>
+  <rect x="16" y="15" width="8" height="8" fill="#97b5ff"/>
   <text class="bar-title" x="34" y="24">production - eks / karpenter / spot</text>
 
   <g class="stage">
     <text class="t" x="24" y="72" textLength="336">$ kubectl get pods -w -l app=tenant-worker</text>
     <g class="cover">
-      <rect x="24" y="57" width="346" height="20" fill="#090d0b"/>
+      <rect x="24" y="57" width="346" height="20" fill="#101725"/>
       <g class="caret">
-        <rect class="caret-blink" x="24" y="59" width="5.5" height="15" fill="#53c287"/>
+        <rect class="caret-blink" x="24" y="59" width="5.5" height="15" fill="#97b5ff"/>
       </g>
     </g>
 
